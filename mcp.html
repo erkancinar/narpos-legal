@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NarPOS'u Claude ve ChatGPT'ye Bağlayın — NarPOS</title>
+<meta name="description" content="NarCLOUD ve NarBOSS satış raporlarınızı Claude ya da ChatGPT içinde sormak için kurulum ve destek sayfası.">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<style>
+:root{
+  --primary:#ff3011;--primary-dark:#d9280f;--primary-soft:#fff5f2;
+  --ink:#111827;--text:#374151;--muted:#6b7280;
+  --bg:#fafafa;--card:#fff;--border:#e8e5e3;
+  --shadow-sm:0 1px 2px rgba(17,24,39,.04);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(820px,100%);margin:0 auto;padding:24px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0 24px;border-bottom:1px solid var(--border);margin-bottom:32px}
+.logo{height:36px;width:auto}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;border:1px solid transparent;transition:all .2s}
+.back:hover{color:var(--primary);background:var(--primary-soft);text-decoration:none}
+.back svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.home-link{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;border:1px solid var(--border);background:#fff;transition:all .2s;text-decoration:none}
+.home-link:hover{border-color:var(--primary);color:var(--primary);text-decoration:none}
+.home-link svg{width:14px;height:14px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.header-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+article{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:48px 40px;box-shadow:var(--shadow-sm)}
+.eyebrow{display:inline-block;color:var(--primary-dark);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+h1{color:var(--ink);font-size:clamp(28px,4.5vw,40px);line-height:1.15;letter-spacing:-.01em;font-weight:800;margin-bottom:8px}
+.updated{color:var(--muted);font-size:14px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+h2{color:var(--ink);font-size:20px;margin:36px 0 14px;font-weight:700;letter-spacing:-.005em}
+h2:first-of-type{margin-top:0}
+p{margin-bottom:16px;color:var(--text)}
+ul{margin:16px 0;padding-left:24px}
+li{margin-bottom:8px;color:var(--text)}
+li::marker{color:var(--primary)}
+strong{color:var(--ink);font-weight:600}
+.contact{background:linear-gradient(135deg,var(--primary-soft) 0%,#fff 100%);border:1px solid var(--border);border-left:4px solid var(--primary);padding:24px;margin:32px 0 0;border-radius:8px;font-size:14px;line-height:1.8}
+.contact strong{display:block;color:var(--ink);margin-bottom:10px;font-size:15px}
+.footer{margin-top:48px;text-align:center;font-size:13px;color:var(--muted);padding-bottom:16px}
+@media(max-width:560px){.wrap{padding:18px 16px}.site-header{padding-bottom:18px;margin-bottom:24px}.logo{height:30px}.back{padding:6px 12px;font-size:13px}article{padding:28px 22px;border-radius:10px}h2{font-size:18px;margin-top:28px}.contact{padding:18px}}
+ol{margin:16px 0;padding-left:24px}code{background:var(--primary-soft);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}#en{margin-top:56px;padding-top:40px;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <a href="https://narpos.com.tr" aria-label="NarPOS"><img class="logo" src="assets/narpos-logo.svg" alt="NarPOS"></a>
+  <div class="header-actions"><a class="back" href="index.html"><svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Yasal belgeler</a><a class="home-link" href="https://narpos.com.tr">narpos.com.tr <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+</header>
+
+<article>
+<div lang="tr" id="tr">
+<span class="eyebrow">Claude ve ChatGPT</span>
+<h1>NarPOS'u Claude ve ChatGPT'ye bağlayın</h1>
+<p class="updated">Satışlarınızı sohbet ederek sorun. NarCLOUD ya da NarBOSS hesabınızın olması yeterlidir. · <a href="#en">English</a></p>
+<h2>Kurulum</h2>
+<ol>
+<li>Claude ya da ChatGPT'de bağlayıcılar bölümünü açın ve NarPOS'u ekleyin. Listede yoksa adres olarak <code>https://mcp.narpos.com.tr/mcp</code> yazın.</li>
+<li>Kullandığınız ürünleri seçin ve ürün hesabınızla giriş yapın.</li>
+<li>İzin verin ve sorunuzu yazın.</li>
+</ol>
+<h2>Örnek sorular</h2>
+<ul>
+<li>Dün şubelerimin cirosu ne kadardı?</li>
+<li>Bu hafta ödemeler nasıl dağıldı?</li>
+<li>Geçen ay şubelerimi karşılaştır.</li>
+</ul>
+<h2>Bilmeniz gerekenler</h2>
+<ul>
+<li>Yalnız yetkili olduğunuz şubeler görünür.</li>
+<li>Bir soruda en çok 93 günlük dönem istenebilir.</li>
+<li>NarBOSS yönetici hesapları bağlanamaz.</li>
+</ul>
+<div class="contact"><strong>Destek</strong><a href="mailto:info@narpos.com.tr">info@narpos.com.tr</a> · <a href="tel:+902129094889">0212 909 48 89</a><br><a href="privacy">Gizlilik Politikası</a> · <a href="terms">Kullanım Koşulları</a></div>
+</div>
+<div lang="en" id="en">
+<span class="eyebrow">Claude and ChatGPT</span>
+<h1>Connect NarPOS to Claude and ChatGPT</h1>
+<p class="updated">Ask about your sales in a chat. All you need is a NarCLOUD or NarBOSS account. · <a href="#tr">Türkçe</a></p>
+<h2>Setup</h2>
+<ol>
+<li>Open the connectors section in Claude or ChatGPT and add NarPOS. If it is not listed, enter <code>https://mcp.narpos.com.tr/mcp</code> as the address.</li>
+<li>Choose the products you use and sign in with your product account.</li>
+<li>Allow access and type your question.</li>
+</ol>
+<h2>Example questions</h2>
+<ul>
+<li>What was the revenue of my branches yesterday?</li>
+<li>How were this week's sales paid?</li>
+<li>Compare my branches for last month.</li>
+</ul>
+<h2>Good to know</h2>
+<ul>
+<li>You only see the branches you are authorized for.</li>
+<li>One question can cover up to 93 days.</li>
+<li>NarBOSS administrator accounts cannot be connected.</li>
+</ul>
+<div class="contact"><strong>Support</strong><a href="mailto:info@narpos.com.tr">info@narpos.com.tr</a> · <a href="tel:+902129094889">0212 909 48 89</a><br><a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a> (Turkish)</div>
+</div>
+</article>
+
+<footer class="footer">
+<p>© 2026 NarPOS Yazılım Mühendislik Bilgisayar ve Danışmanlık Ticaret A.Ş. — Tüm hakları saklıdır.</p>
+</footer>
+
+</div>
+</body>
+</html>

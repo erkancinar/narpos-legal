@@ -13,6 +13,7 @@ NarPOS Yazılım A.Ş. iç araçları için yasal belgeler — statik HTML site.
 - `terms.html` — Kullanım Koşulları
 - `terms-narcrm.html` — NarCRM Kullanım Sözleşmesi
 - `kvkk.html` — KVKK Aydınlatma Metni
+- `mcp.html` — Claude ve ChatGPT bağlayıcısı kurulum/destek sayfası (TR + EN)
 
 ## Lokal test
 
